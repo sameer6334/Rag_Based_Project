@@ -1,0 +1,4 @@
+transcription_output.json
+__pycache__/
+ffmpeg-master-latest-win64-gpl-shared/
+.env
