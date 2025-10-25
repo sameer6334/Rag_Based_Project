@@ -1,0 +1,7 @@
+So you're trying to figure out where HTML was concluded in our Sigma Web Development course?
+
+HTML is actually concluded in Video 13. The conclusion happens around the 2-minute mark (specifically, from 2:56 seconds) and again later on in the video.
+
+To be more specific, after some introductory sections, the instructor wraps up their explanation of HTML tags and entities around 2:56 If you want to wa seconds into the video.tch that exact moment, you can jump straight to Video 13 at the 2-minute mark.
+
+However, I noticed that there's another mention of "concluding HTML" later on in the same video, around 1 minute after the initial conclusion (from 4:00 seconds). This time, the instructor mentions they'll be wrapping up their explanation of HTML shortly.
